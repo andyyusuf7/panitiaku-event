@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PanitiaKu - Demo statis GitHub Pages sistem rekrutmen panitia event konsep umum (8 divisi).">
+  <title>Open Recruitment Panitia (Umum) | Panitia.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-static-demo="1">
+<header class="topbar">
+  <a class="brand" href="#beranda">Panitia.</a>
+  <button class="menu-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNav">Menu</button>
+  <nav class="nav" id="mainNav" aria-label="Menu utama">
+    <a class="active" href="#beranda">Beranda</a>
+    <a href="#divisi">8 Divisi</a>
+    <a href="#pengumuman">Pengumuman</a>
+    <a href="#formulir">Formulir Umum</a>
+    <a href="#tentang">Tentang Kami</a>
+  </nav>
+</header>
+
+<main class="site-main" id="beranda">
+  <header class="page-head">
+    <h1>Open Recruitment Panitia (Konsep Umum)</h1>
+    <p class="muted">Terbuka untuk masyarakat umum, pelajar, mahasiswa, komunitas, dan profesional. Versi demo statis GitHub Pages.</p>
+  </header>
+
+  <p><span class="status-live" id="statusLive">Pendaftaran dibuka (Demo GitHub Pages)</span></p>
+
+  <section class="grid reveal" aria-label="Statistik">
+    <div class="card"><div class="nilai" data-stat="pendaftar">12</div><div class="label">Total pendaftar</div></div>
+    <div class="card"><div class="nilai" data-stat="diterima">8</div><div class="label">Calon diterima</div></div>
+    <div class="card"><div class="nilai" data-stat="divisi">8</div><div class="label">Divisi tersedia</div></div>
+    <div class="card"><div class="nilai" data-stat="panitia">10</div><div class="label">Panitia aktif</div></div>
+  </section>
+
+  <h2 class="section-title" id="divisi">8 Divisi Kepanitiaan</h2>
+  <section class="grid">
+    <article class="card reveal"><h3>Acara</h3><p>Menyusun konsep, rundown, dan menjalankan seluruh rangkaian kegiatan acara.</p><span class="badge">Koor Acara</span></article>
+    <article class="card reveal"><h3>Humas</h3><p>Mengelola komunikasi eksternal, publikasi mitra media, dan undangan resmi.</p><span class="badge">Koor Humas</span></article>
+    <article class="card reveal"><h3>Publikasi dan Dokumentasi</h3><p>Mengelola desain, media promosi, serta dokumentasi foto dan video kegiatan.</p><span class="badge">Koor Publikasi</span></article>
+    <article class="card reveal"><h3>Perlengkapan</h3><p>Menyediakan, menata, dan memastikan kesiapan seluruh sarana serta alat teknis acara.</p><span class="badge">Koor Perlengkapan</span></article>
+    <article class="card reveal"><h3>Konsumsi</h3><p>Merencanakan, menyediakan, dan mendistribusikan konsumsi peserta, tamu, dan panitia.</p><span class="badge">Koor Konsumsi</span></article>
+    <article class="card reveal"><h3>Keamanan</h3><p>Menjaga ketertiban, alur keluar-masuk, parkir, dan keselamatan selama acara.</p><span class="badge">Koor Keamanan</span></article>
+    <article class="card reveal"><h3>Sponsorship</h3><p>Menyusun proposal pendanaan serta menjalin kerja sama dengan pihak sponsor.</p><span class="badge">Koor Sponsorship</span></article>
+    <article class="card reveal"><h3>Kesekretariatan</h3><p>Mengelola administrasi, persuratan, presensi, registrasi peserta, dan sertifikat.</p><span class="badge">Koor Kesekretariatan</span></article>
+  </section>
+
+  <h2 class="section-title" id="pengumuman">Preview Pengumuman Diterima &amp; Ditolak</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Nama</th><th>Kategori</th><th>Instansi / Asal</th><th>Divisi</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>Alya Putri Rahma</td><td>Mahasiswa</td><td>UNESA</td><td>Acara</td><td><span class="badge badge-ok">Diterima</span></td></tr>
+      <tr><td>Dimas Pratama</td><td>Umum</td><td>Relawan Event Surabaya</td><td>Humas</td><td><span class="badge badge-ok">Diterima</span></td></tr>
+      <tr><td>Fajar Nugroho</td><td>Pekerja/Profesional</td><td>Teknisi Audio Visual Mandiri</td><td>Perlengkapan</td><td><span class="badge badge-ok">Diterima</span></td></tr>
+      <tr><td>Kevin Wijaya</td><td>Pelajar</td><td>SMKN 2 Surabaya</td><td>Acara</td><td><span class="badge badge-bad">Ditolak</span></td></tr>
+      <tr><td>Tari Melati</td><td>Umum</td><td>Freelancer Konten Sosial</td><td>Sponsorship</td><td><span class="badge badge-bad">Ditolak</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 class="section-title" id="formulir">Simulasi Formulir Pendaftaran Umum</h2>
+  <form class="card form-card" id="demoForm" data-validate>
+    <div class="field"><label for="d_noid">No. Identitas (NIK / NIM / NIS)</label>
+      <input type="text" id="d_noid" pattern="[A-Za-z0-9-]{6,25}" required data-pesan="No. Identitas 6-25 karakter huruf/angka."></div>
+    <div class="field"><label for="d_kat">Kategori Pendaftar</label>
+      <select id="d_kat" required data-pesan="Pilih kategori pendaftar.">
+        <option value="Umum">Umum</option><option value="Mahasiswa">Mahasiswa</option>
+        <option value="Pelajar">Pelajar</option><option value="Komunitas">Komunitas</option>
+        <option value="Pekerja/Profesional">Pekerja/Profesional</option>
+      </select></div>
+    <div class="field"><label for="d_inst">Instansi / Kampus / Sekolah / Komunitas</label>
+      <input type="text" id="d_inst" maxlength="120" required data-pesan="Instansi atau asal wajib diisi."></div>
+    <div class="field"><label for="d_div">Pilihan Divisi</label>
+      <select id="d_div" required data-pesan="Pilih salah satu divisi.">
+        <option value="">-- pilih divisi --</option>
+        <option>Acara</option><option>Humas</option><option>Publikasi dan Dokumentasi</option>
+        <option>Perlengkapan</option><option>Konsumsi</option><option>Keamanan</option>
+        <option>Sponsorship</option><option>Kesekretariatan</option>
+      </select></div>
+    <div class="field"><label for="d_mot">Motivasi &amp; Pengalaman Singkat</label>
+      <textarea id="d_mot" rows="3" minlength="15" required data-pesan="Isi motivasi minimal 15 karakter."></textarea></div>
+    <button type="submit" class="btn">Uji Validasi Formulir</button>
+    <p class="muted small" id="demoResult" role="status"></p>
+  </form>
+
+  <h2 class="section-title" id="tentang">Tentang Kami &amp; FAQ</h2>
+  <div class="faq">
+    <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false">Siapa yang dapat mendaftar?</button>
+      <div class="faq-a"><p>Terbuka untuk masyarakat umum, pelajar, mahasiswa lintas kampus, komunitas, dan pekerja profesional.</p></div></div>
+    <div class="faq-item"><button type="button" class="faq-q" aria-expanded="false">Bagaimana menjalankan versi dinamis PHP + MySQL?</button>
+      <div class="faq-a"><p>Salin folder <code>panitia_event</code> ke <code>htdocs</code> XAMPP, import <code>database.sql</code>, jalankan <code>seed.php</code> sekali, lalu buka <code>localhost/panitia_event/</code>.</p></div></div>
+  </div>
+</main>
+
+<footer class="site-footer">&copy; 2026 Panitia. &middot; Kelompok 10 (UTS Pemrograman Web &amp; UAS PBO)</footer>
+<script src="app.js"></script>
+<script>
+document.getElementById('demoForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+  if (!this.querySelector('.invalid')) {
+    document.getElementById('demoResult').textContent =
+      'Validasi berhasil! Kategori: ' + document.getElementById('d_kat').value +
+      ' | Divisi: ' + document.getElementById('d_div').value + '.';
+  }
+});
+</script>
+</body>
+</html>
